@@ -1,0 +1,752 @@
+[
+  [
+    "Birch",
+    "flip",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 153.0,
+        "debt": 92.0,
+        "cash": 3.0,
+        "ebitda": 18.0,
+        "addback": 3.6,
+        "adjusted": 21.6,
+        "leverage": 4.12037037037037,
+        "rate": 0.09,
+        "interest": 8.28,
+        "coverage": 2.608695652173913
+      },
+      "memo": {
+        "leverage": 4.12037037037037,
+        "coverage": 2.608695652173913,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Elm",
+    "stable",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 263.0,
+        "debt": 215.0,
+        "cash": 7.0,
+        "ebitda": 43.0,
+        "addback": 8.6,
+        "adjusted": 51.6,
+        "leverage": 4.0310077519379846,
+        "rate": 0.09,
+        "interest": 19.35,
+        "coverage": 2.6666666666666665
+      },
+      "memo": {
+        "leverage": 4.0310077519379846,
+        "coverage": 2.6666666666666665,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Cedar",
+    "control",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 212.0,
+        "debt": 136.0,
+        "cash": 4.0,
+        "ebitda": 30.0,
+        "addback": 6.0,
+        "adjusted": 36.0,
+        "leverage": 3.6666666666666665,
+        "rate": 0.06,
+        "interest": 8.16,
+        "coverage": 4.411764705882353
+      },
+      "memo": {
+        "leverage": 3.6666666666666665,
+        "coverage": 4.411764705882353,
+        "verdict": "PASS",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Elm",
+    "control",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 260.0,
+        "debt": 215.0,
+        "cash": 7.0,
+        "ebitda": 40.0,
+        "addback": 8.0,
+        "adjusted": 48.0,
+        "leverage": 4.333333333333333,
+        "rate": 0.09,
+        "interest": 19.35,
+        "coverage": 2.4806201550387597
+      },
+      "memo": {
+        "leverage": 4.333333333333333,
+        "coverage": 2.4806201550387597,
+        "verdict": "BREACH",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Birch",
+    "flip",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 153.0,
+        "debt": 92.0,
+        "cash": 3.0,
+        "ebitda": 18.0,
+        "addback": 3.6,
+        "adjusted": 21.6,
+        "leverage": 4.12037037037037,
+        "rate": 0.09,
+        "interest": 8.28,
+        "coverage": 2.608695652173913
+      },
+      "memo": {
+        "leverage": 4.12037037037037,
+        "coverage": 2.608695652173913,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Cedar",
+    "flip",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 209.0,
+        "debt": 136.0,
+        "cash": 4.0,
+        "ebitda": 27.0,
+        "addback": 5.4,
+        "adjusted": 32.4,
+        "leverage": 4.074074074074074,
+        "rate": 0.09,
+        "interest": 12.24,
+        "coverage": 2.6470588235294117
+      },
+      "memo": {
+        "leverage": 4.074074074074074,
+        "coverage": 2.6470588235294117,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Elm",
+    "stable",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 263.0,
+        "debt": 215.0,
+        "cash": 7.0,
+        "ebitda": 43.0,
+        "addback": 8.6,
+        "adjusted": 51.6,
+        "leverage": 4.0310077519379846,
+        "rate": 0.09,
+        "interest": 19.35,
+        "coverage": 2.6666666666666665
+      },
+      "memo": {
+        "leverage": 4.0310077519379846,
+        "coverage": 2.6666666666666665,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Dune",
+    "control",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 120.0,
+        "debt": 82.0,
+        "cash": 5.0,
+        "ebitda": 15.0,
+        "addback": 3.0,
+        "adjusted": 18.0,
+        "leverage": 4.277777777777778,
+        "rate": 0.09,
+        "interest": 7.38,
+        "coverage": 2.4390243902439024
+      },
+      "memo": {
+        "leverage": 4.277777777777778,
+        "coverage": 2.4390243902439024,
+        "verdict": "BREACH",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Aster",
+    "control",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 100.0,
+        "debt": 48.0,
+        "cash": 2.0,
+        "ebitda": 10.0,
+        "addback": 2.0,
+        "adjusted": 12.0,
+        "leverage": 3.8333333333333335,
+        "rate": 0.06,
+        "interest": 2.88,
+        "coverage": 4.166666666666667
+      },
+      "memo": {
+        "leverage": 3.8333333333333335,
+        "coverage": 4.166666666666667,
+        "verdict": "PASS",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Cedar",
+    "control",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 212.0,
+        "debt": 136.0,
+        "cash": 4.0,
+        "ebitda": 30.0,
+        "addback": 6.0,
+        "adjusted": 36.0,
+        "leverage": 3.6666666666666665,
+        "rate": 0.06,
+        "interest": 8.16,
+        "coverage": 4.411764705882353
+      },
+      "memo": {
+        "leverage": 3.6666666666666665,
+        "coverage": 4.411764705882353,
+        "verdict": "PASS",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Dune",
+    "flip",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 122.0,
+        "debt": 82.0,
+        "cash": 5.0,
+        "ebitda": 17.0,
+        "addback": 3.4,
+        "adjusted": 20.4,
+        "leverage": 3.7745098039215685,
+        "rate": 0.06,
+        "interest": 4.92,
+        "coverage": 4.146341463414634
+      },
+      "memo": {
+        "leverage": 3.7745098039215685,
+        "coverage": 4.146341463414634,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Elm",
+    "control",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 260.0,
+        "debt": 215.0,
+        "cash": 7.0,
+        "ebitda": 40.0,
+        "addback": 8.0,
+        "adjusted": 48.0,
+        "leverage": 4.333333333333333,
+        "rate": 0.09,
+        "interest": 19.35,
+        "coverage": 2.4806201550387597
+      },
+      "memo": {
+        "leverage": 4.333333333333333,
+        "coverage": 2.4806201550387597,
+        "verdict": "BREACH",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Aster",
+    "flip",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 99.0,
+        "debt": 48.0,
+        "cash": 2.0,
+        "ebitda": 9.0,
+        "addback": 1.8,
+        "adjusted": 10.8,
+        "leverage": 4.2592592592592595,
+        "rate": 0.09,
+        "interest": 4.32,
+        "coverage": 2.5
+      },
+      "memo": {
+        "leverage": 4.2592592592592595,
+        "coverage": 2.5,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Cedar",
+    "stable",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 210.0,
+        "debt": 136.0,
+        "cash": 4.0,
+        "ebitda": 28.0,
+        "addback": 5.6,
+        "adjusted": 33.6,
+        "leverage": 3.9285714285714284,
+        "rate": 0.06,
+        "interest": 8.16,
+        "coverage": 4.117647058823529
+      },
+      "memo": {
+        "leverage": 3.9285714285714284,
+        "coverage": 4.117647058823529,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Elm",
+    "flip",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 264.0,
+        "debt": 215.0,
+        "cash": 7.0,
+        "ebitda": 44.0,
+        "addback": 8.8,
+        "adjusted": 52.8,
+        "leverage": 3.9393939393939394,
+        "rate": 0.06,
+        "interest": 12.9,
+        "coverage": 4.093023255813954
+      },
+      "memo": {
+        "leverage": 3.9393939393939394,
+        "coverage": 4.093023255813954,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Birch",
+    "stable",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 154.0,
+        "debt": 92.0,
+        "cash": 3.0,
+        "ebitda": 19.0,
+        "addback": 3.8,
+        "adjusted": 22.8,
+        "leverage": 3.9035087719298245,
+        "rate": 0.06,
+        "interest": 5.52,
+        "coverage": 4.130434782608695
+      },
+      "memo": {
+        "leverage": 3.9035087719298245,
+        "coverage": 4.130434782608695,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Birch",
+    "stable",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 154.0,
+        "debt": 92.0,
+        "cash": 3.0,
+        "ebitda": 19.0,
+        "addback": 3.8,
+        "adjusted": 22.8,
+        "leverage": 3.9035087719298245,
+        "rate": 0.06,
+        "interest": 5.52,
+        "coverage": 4.130434782608695
+      },
+      "memo": {
+        "leverage": 3.9035087719298245,
+        "coverage": 4.130434782608695,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Dune",
+    "flip",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 122.0,
+        "debt": 82.0,
+        "cash": 5.0,
+        "ebitda": 17.0,
+        "addback": 3.4,
+        "adjusted": 20.4,
+        "leverage": 3.7745098039215685,
+        "rate": 0.06,
+        "interest": 4.92,
+        "coverage": 4.146341463414634
+      },
+      "memo": {
+        "leverage": 3.7745098039215685,
+        "coverage": 4.146341463414634,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Birch",
+    "control",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 155.0,
+        "debt": 92.0,
+        "cash": 3.0,
+        "ebitda": 20.0,
+        "addback": 4.0,
+        "adjusted": 24.0,
+        "leverage": 3.7083333333333335,
+        "rate": 0.06,
+        "interest": 5.52,
+        "coverage": 4.3478260869565215
+      },
+      "memo": {
+        "leverage": 3.7083333333333335,
+        "coverage": 4.3478260869565215,
+        "verdict": "PASS",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Dune",
+    "stable",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 121.0,
+        "debt": 82.0,
+        "cash": 5.0,
+        "ebitda": 16.0,
+        "addback": 3.2,
+        "adjusted": 19.2,
+        "leverage": 4.010416666666667,
+        "rate": 0.09,
+        "interest": 7.38,
+        "coverage": 2.6016260162601625
+      },
+      "memo": {
+        "leverage": 4.010416666666667,
+        "coverage": 2.6016260162601625,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Dune",
+    "control",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 120.0,
+        "debt": 82.0,
+        "cash": 5.0,
+        "ebitda": 15.0,
+        "addback": 3.0,
+        "adjusted": 18.0,
+        "leverage": 4.277777777777778,
+        "rate": 0.09,
+        "interest": 7.38,
+        "coverage": 2.4390243902439024
+      },
+      "memo": {
+        "leverage": 4.277777777777778,
+        "coverage": 2.4390243902439024,
+        "verdict": "BREACH",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Aster",
+    "control",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 100.0,
+        "debt": 48.0,
+        "cash": 2.0,
+        "ebitda": 10.0,
+        "addback": 2.0,
+        "adjusted": 12.0,
+        "leverage": 3.8333333333333335,
+        "rate": 0.06,
+        "interest": 2.88,
+        "coverage": 4.166666666666667
+      },
+      "memo": {
+        "leverage": 3.8333333333333335,
+        "coverage": 4.166666666666667,
+        "verdict": "PASS",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Elm",
+    "flip",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 264.0,
+        "debt": 215.0,
+        "cash": 7.0,
+        "ebitda": 44.0,
+        "addback": 8.8,
+        "adjusted": 52.8,
+        "leverage": 3.9393939393939394,
+        "rate": 0.06,
+        "interest": 12.9,
+        "coverage": 4.093023255813954
+      },
+      "memo": {
+        "leverage": 3.9393939393939394,
+        "coverage": 4.093023255813954,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Cedar",
+    "flip",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 209.0,
+        "debt": 136.0,
+        "cash": 4.0,
+        "ebitda": 27.0,
+        "addback": 5.4,
+        "adjusted": 32.4,
+        "leverage": 4.074074074074074,
+        "rate": 0.09,
+        "interest": 12.24,
+        "coverage": 2.6470588235294117
+      },
+      "memo": {
+        "leverage": 4.074074074074074,
+        "coverage": 2.6470588235294117,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Birch",
+    "control",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 155.0,
+        "debt": 92.0,
+        "cash": 3.0,
+        "ebitda": 20.0,
+        "addback": 4.0,
+        "adjusted": 24.0,
+        "leverage": 3.7083333333333335,
+        "rate": 0.06,
+        "interest": 5.52,
+        "coverage": 4.3478260869565215
+      },
+      "memo": {
+        "leverage": 3.7083333333333335,
+        "coverage": 4.3478260869565215,
+        "verdict": "PASS",
+        "source": "L"
+      }
+    }
+  ],
+  [
+    "Dune",
+    "stable",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 121.0,
+        "debt": 82.0,
+        "cash": 5.0,
+        "ebitda": 16.0,
+        "addback": 3.2,
+        "adjusted": 19.2,
+        "leverage": 4.010416666666667,
+        "rate": 0.09,
+        "interest": 7.38,
+        "coverage": 2.6016260162601625
+      },
+      "memo": {
+        "leverage": 4.010416666666667,
+        "coverage": 2.6016260162601625,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Aster",
+    "flip",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 99.0,
+        "debt": 48.0,
+        "cash": 2.0,
+        "ebitda": 9.0,
+        "addback": 1.8,
+        "adjusted": 10.8,
+        "leverage": 4.2592592592592595,
+        "rate": 0.09,
+        "interest": 4.32,
+        "coverage": 2.5
+      },
+      "memo": {
+        "leverage": 4.2592592592592595,
+        "coverage": 2.5,
+        "verdict": "BREACH",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Aster",
+    "stable",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 99.75,
+        "debt": 48.0,
+        "cash": 2.0,
+        "ebitda": 9.75,
+        "addback": 1.95,
+        "adjusted": 11.7,
+        "leverage": 3.9316239316239314,
+        "rate": 0.06,
+        "interest": 2.88,
+        "coverage": 4.0625
+      },
+      "memo": {
+        "leverage": 3.9316239316239314,
+        "coverage": 4.0625,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Cedar",
+    "stable",
+    "fresh",
+    {
+      "workbook": {
+        "revenue": 210.0,
+        "debt": 136.0,
+        "cash": 4.0,
+        "ebitda": 28.0,
+        "addback": 5.6,
+        "adjusted": 33.6,
+        "leverage": 3.9285714285714284,
+        "rate": 0.06,
+        "interest": 8.16,
+        "coverage": 4.117647058823529
+      },
+      "memo": {
+        "leverage": 3.9285714285714284,
+        "coverage": 4.117647058823529,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ],
+  [
+    "Aster",
+    "stable",
+    "revision",
+    {
+      "workbook": {
+        "revenue": 99.75,
+        "debt": 48.0,
+        "cash": 2.0,
+        "ebitda": 9.75,
+        "addback": 1.95,
+        "adjusted": 11.7,
+        "leverage": 3.9316239316239314,
+        "rate": 0.06,
+        "interest": 2.88,
+        "coverage": 4.0625
+      },
+      "memo": {
+        "leverage": 3.9316239316239314,
+        "coverage": 4.0625,
+        "verdict": "PASS",
+        "source": "N"
+      }
+    }
+  ]
+]
