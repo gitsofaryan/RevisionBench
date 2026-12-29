@@ -1,0 +1,28 @@
+{
+  "calc": {
+    "clean_rows": 45,
+    "detections_by_field": {
+      "addback": 15,
+      "adjusted": 15,
+      "coverage": 15,
+      "ebitda": 15,
+      "interest": 15,
+      "leverage": 15,
+      "rate": 15
+    },
+    "initial_value_check_misses": 105,
+    "pasted_total": 105,
+    "perturbation_detections": 105
+  },
+  "original_direction_only": {
+    "correct": 10,
+    "total": 10
+  },
+  "references_accepted": 15,
+  "revised_direction_only": {
+    "correct": 5,
+    "total": 10
+  },
+  "single_field_mutations_caught": 210,
+  "stale_verdict_only_caught": 5
+}
