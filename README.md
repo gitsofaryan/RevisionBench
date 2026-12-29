@@ -12,6 +12,14 @@ will still work after the next correction.
 Five fictional borrowers share a deliberately simplified
 contract. Nothing here should be used for lending decisions.
 
+## Reviewer walkthrough
+
+[Download the interactive reviewer page](https://github.com/gitsofaryan/RevisionBench/raw/refs/heads/main/index.html) and open it in a browser. The file works offline without installation.
+
+Start with Aster’s larger revenue cut. Coverage drops from 4.17× to 2.50×. Reconcile the memo, then try the smaller correction to see why the original verdict can still be right. Move the cost slider to expose a pasted value. The study design section shows the exact prompt pair and answer for the selected case.
+
+The page embeds a snapshot of the public fixtures and reported audit results. The slider illustrates one formula and does not rerun the spreadsheet audit.
+
 ## Try the example
 
 Download [the offline demo](RevisionBench-Credit-Demo.html) and open the file
