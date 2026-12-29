@@ -1,0 +1,15 @@
+test_bad (test_pilot.Checks.test_bad) ... ok
+test_boundaries (test_pilot.Checks.test_boundaries) ... ok
+test_branches (test_pilot.Checks.test_branches) ... ok
+test_manual (test_pilot.Checks.test_manual) ... ok
+test_mutations (test_pilot.Checks.test_mutations) ... ok
+test_ambiguous_response (test_pilot.LeakageAndScoring.test_ambiguous_response) ... ok
+test_direction_alone (test_pilot.LeakageAndScoring.test_direction_alone) ... ok
+test_prior_contrast (test_pilot.LeakageAndScoring.test_prior_contrast) ... ok
+test_request_binds (test_pilot.LeakageAndScoring.test_request_binds) ... ok
+test_same_direction_opposite_decisions (test_pilot.LeakageAndScoring.test_same_direction_opposite_decisions) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.071s
+
+OK
